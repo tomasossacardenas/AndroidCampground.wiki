@@ -48,7 +48,7 @@ The app user interface will include the following screens:
 2. Campground creation screen with input fields for name, location, price, description, and image selection.
 3. Campground detail screen with all campground information.
 
-#Module 5 Advances:
+# Module 5 Advances:
 
 The project has already been started and is still in progress, I have created three main activities based on the 3 wireframes I stated in the outlines, each activity has its own XML file which is for the UI of the activity.
 
